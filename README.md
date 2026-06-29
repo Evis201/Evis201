@@ -15,6 +15,7 @@
 - 🎮 Learning **game development** with **Unity** &amp; **C#**
 - 🔧 Diving into **low-level programming** with **C / C++**
 - 🌐 Exploring the **web** with **JavaScript / TypeScript**
+- 🪐 Passionate about **space** and the **theories** behind how the universe works
 - 💡 Always building something to learn how it works under the hood
 
 ---
@@ -57,10 +58,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Evis201&theme=tokyonight&hide_border=true" alt="streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Evis201&theme=tokyonight&no-frame=true&column=7&margin-w=8" alt="trophies" />
 </p>
 
 ---
